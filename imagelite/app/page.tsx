@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Template } from "./components";
-import  Cadastro  from "./components/Cadastro";
 
 export default function Home() {
   return (
@@ -12,17 +11,26 @@ export default function Home() {
             Welcome
           </h1>
 
-          <Cadastro />
-
           <Link
             href="/login"
+            className="px-6 py-3 rounded-lg font-bold uppercase tracking-wide
+                       bg-purple-700 border border-[#1495FF] text-white
+                       shadow-[0_0_10px_rgba(199,14,245,0.64)]
+                       hover:bg-purple-600 hover:shadow-[0_0_20px_rgba(255,20,196,0.9)]
+                       transition-all duration-300"
+          >
+            Login
+          </Link>
+
+          <Link
+            href="/galeria"
             className="mt-4 px-6 py-3 rounded-lg font-bold uppercase tracking-wide
                        bg-purple-700 border border-[#1495FF] text-white
                        shadow-[0_0_10px_rgba(199,14,245,0.64)]
                        hover:bg-purple-600 hover:shadow-[0_0_20px_rgba(255,20,196,0.9)]
                        transition-all duration-300"
           >
-            Ir para Login
+            Ir para galeria
           </Link>
 
         </main>
