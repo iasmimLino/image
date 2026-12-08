@@ -1,8 +1,8 @@
 'use client'
 import { Template, ImageCard } from '../components';
-import { useImageService } from '../resource/service';
+import { useImageService } from '../resource/image/service';
 import { useState } from 'react';
-import { Image } from '../resource/image';
+import { Image } from '../resource/image/image';
 import { Button } from '../components';
 import { useRouter } from 'next/navigation';
 
